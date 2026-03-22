@@ -8,11 +8,11 @@ const faqs: FAQ[] = [
     answer: "Avishkar is the flagship technical paper presentation event of IEEE-VBIT SB, exclusively for freshmen."
   },
   {
-    question: "When and where will Avishkar 2K25 be held?",
+    question: "When and where will Avishkar 2K26 be held?",
     answer: "The event details will be communicated soon. Stay tuned to our social media handles."
   },
   {
-    question: "What are the tracks in Avishkar 2K25?",
+    question: "What are the tracks in Avishkar 2K26?",
     answer: "We have multiple technical tracks covering various engineering domains. Details will be provided in the registration form."
   },
   {
@@ -20,7 +20,7 @@ const faqs: FAQ[] = [
     answer: "A problem statement is a concise description of an issue that needs to be addressed or a condition that needs to be improved upon."
   },
   {
-    question: "How can I register for Avishkar 2K25?",
+    question: "How can I register for Avishkar 2K26?",
     answer: "You can register through the registration link provided on the home page."
   },
   {
@@ -28,7 +28,7 @@ const faqs: FAQ[] = [
     answer: "The registration deadlines will be announced shortly."
   },
   {
-    question: "Is there any registration fee for Avishkar 2K25?",
+    question: "Is there any registration fee for Avishkar 2K26?",
     answer: "Registration details including fees (if any) will be mentioned in the registration form."
   },
   {

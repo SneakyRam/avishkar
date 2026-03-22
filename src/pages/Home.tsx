@@ -16,7 +16,7 @@ export default function Home() {
         />
         <div className="relative z-10 text-center px-4">
           <h1 className="text-6xl md:text-8xl font-bold text-white mb-8 tracking-tight">
-            Avishkar 2K25
+            Avishkar 2K26
           </h1>
           <button className="bg-white text-gray-900 px-12 py-4 rounded-full text-2xl font-bold hover:bg-primary hover:text-white transition-all shadow-2xl">
             Register
